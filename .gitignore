@@ -1,0 +1,16 @@
+target/
+*.class
+*.log
+logs/
+reports/
+test-output/
+screenshots/
+# IDE
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+# OS
+.DS_Store
+Thumbs.db
